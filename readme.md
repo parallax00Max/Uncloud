@@ -65,7 +65,7 @@ Your decisions stay yours.
 
 ## 📦 Download
 
-👉 [Download Latest APK](PASTE_YOUR_APK_LINK_HERE)
+👉 [Download Latest APK](https://github.com/parallax00Max/Uncloud/releases/download/v-1.0.0/Uncloud-1.0.0.apk)
 
 ---
 
